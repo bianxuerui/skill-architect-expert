@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Architect Expert"
+  short_description: "Requirement analysis, solution breakdown, and multilingual code implementation"
+  default_prompt: "Analyze the requirement, confirm a requirement specification, confirm an implementation plan, then implement code and validate delivery."
